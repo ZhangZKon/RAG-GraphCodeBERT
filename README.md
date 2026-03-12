@@ -18,14 +18,13 @@ Structure of the project
 > |--Models
 >
 > ​	|--CompDefect ( the model )
+> ​	|--Asym-RAG (the model used for ablation study)
 >
 > |--parser (tools used for extract data-flow，https://github.com/tree-sitter)
 >
 > |--utils
 >
-> ​	|-- myLogger.py
->
-> ​	
+	
 
 ## CompDefect replication
 
