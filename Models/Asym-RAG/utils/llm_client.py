@@ -6,13 +6,9 @@ class DeepseekClient:
     def __init__(self,model_name):
         self.model_name = model_name
         self.client = openai.OpenAI(
-            base_url="https://api.deepseek.com",
-            api_key=os.environ.get("sk-a65aca081a1546c1b356fe917b609c70")
-        )
-        # self.client = openai.OpenAI(
-        #     base_url="https://openkey.cloud/v1",
-        #     api_key=os.environ.get("OPENAI_API_KEY")
-        # )
+             base_url="https://openkey.cloud/v1",
+             api_key=os.environ.get("OPENAI_API_KEY")
+         )
 
     def generate_text(self, prompt,model_settings={}):
         response = self.client.chat.completions.create(
