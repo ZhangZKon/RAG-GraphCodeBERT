@@ -50,7 +50,7 @@ class QwenClient:
         self.model_name = model_name
         self.client = openai.OpenAI(
             base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
-            api_key="sk-1186078c6fff47069bae39f9bc2cb9d4"
+            api_key="os.environ.get("OPENAI_API_KEY")"
         )
 
     def generate_text(self, prompt,model_settings={}):
